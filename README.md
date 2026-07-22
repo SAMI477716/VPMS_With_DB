@@ -36,6 +36,16 @@ Managing campus vehicle traffic manually can lead to congestion, security loopho
 
 ---
 
+## 🌐 Live Demo & Testing
+
+You can explore and test the system through either the live hosted URL or locally:
+
+* **🚀 Deployed Live Application:** [https://vpms-hawassa.infinityfreeapp.com/](https://vpms-hawassa.infinityfreeapp.com/)
+* **💻 Local Access URL:** `http://localhost/VPMS_With_DB/index.php`
+
+> **Note:** You can create a new user account directly on the landing page to log in, test the features, and explore the vehicle registration and parking dashboard!
+---
+
 ## 📂 Project Structure
 
 ```text
