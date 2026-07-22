@@ -36,22 +36,33 @@ Managing campus vehicle traffic manually can lead to congestion, security loopho
 
 ---
 
-## 📂 Database & System Structure
+## 📂 Project Structure
 
 ```text
-vpms/
-├── assets/
-│   ├── css/          # Custom styling and responsive layouts
-│   └── js/           # Client-side validation scripts
-├── config/
-│   └── db.php        # MySQL database connection configuration
+VPMS_WITH_DB/
 ├── includes/
-│   ├── header.php    # Shared navigation bar
-│   └── footer.php    # Shared page footer
-├── pages/
-│   ├── dashboard.php # Admin/Operator dashboard
-│   ├── entry.php     # Vehicle entry logging form
-│   ├── exit.php      # Vehicle exit handling & fee/time calculation
-│   └── slots.php     # Real-time slot allocation map
-├── index.php         # User authentication & portal landing page
-└── vpms_db.sql       # Database schema export file
+│   ├── db_connect.php        # Database connection configuration
+│   ├── delete_vehicle.php    # Backend script for vehicle record deletion
+│   ├── login_handler.php     # User login logic and authentication
+│   ├── logout.php            # Session destroy and logout redirect
+│   ├── register_handler.php  # User registration backend handler
+│   ├── register_vehicle.php  # Vehicle registration backend handler
+│   └── setup_db.php          # Database setup and schema initialization script
+├── partials/
+│   ├── about.html            # About page UI component
+│   ├── announcements.html    # Campus announcements view
+│   ├── contact.html          # Contact info and feedback form
+│   ├── home.html             # Main dashboard homepage template
+│   ├── login.html            # User login interface
+│   ├── map.html              # Interactive campus parking map
+│   ├── overview.html         # System features and status overview
+│   ├── register.html         # User account registration UI
+│   └── rules.html            # Campus parking rules and policies
+├── Home.jpg                  # Homepage background asset
+├── Rule_image.jpg            # Rules section image asset
+├── S-O.jpg                   # System layout image asset
+├── index.php                 # Application entry point and router
+├── main.js                   # Client-side JavaScript & DOM interaction
+├── styles.css                # Global stylesheet for application UI
+├── user-dash.php             # User management dashboard
+└── README.md                 # Project documentation
