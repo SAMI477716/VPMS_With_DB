@@ -1,8 +1,9 @@
 <?php
-$servername = "localhost";
-$username = "root";
-$password = "";
-$dbname = "vpms_db";
+// Docker database connection settings
+$servername = "db";          // Docker service name
+$username   = "vpms_user";
+$password   = "vpms_pass";
+$dbname     = "vpms_db";
 
 // Create connection using MySQLi Object-Oriented
 $conn = new mysqli($servername, $username, $password, $dbname);
@@ -11,4 +12,7 @@ $conn = new mysqli($servername, $username, $password, $dbname);
 if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }
+
+// Optional: set charset
+$conn->set_charset("utf8mb4");
 ?>
