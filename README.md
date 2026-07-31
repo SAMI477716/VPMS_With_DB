@@ -46,6 +46,23 @@ You can explore and test the system through either the live hosted URL or locall
 > **Note:** You can create a new user account directly on the landing page to log in, test the features, and explore the vehicle registration and parking dashboard!
 ---
 
+## Docker Support
+
+This project includes Docker containerization files for a portable PHP/MySQL development environment.
+
+### Included files
+
+* `Dockerfile`
+* `docker-compose.yml`
+
+### Architecture
+
+* **web**: PHP 8 + Apache
+* **db**: MySQL 8
+
+The application was prepared for containerized deployment using Docker Compose service networking.
+
+
 ## 📂 Project Structure
 
 ```text
